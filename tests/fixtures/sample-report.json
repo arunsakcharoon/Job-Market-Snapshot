@@ -1,0 +1,101 @@
+{
+  "query": "Software Engineer",
+  "language": "en",
+  "generatedAt": "2026-03-31T12:00:00.000Z",
+  "topSkills": [
+    {
+      "name": "React / Next.js",
+      "demandLevel": "high",
+      "description": "Frontend frameworks dominate Thai tech job listings, with React being the most requested."
+    },
+    {
+      "name": "Python",
+      "demandLevel": "high",
+      "description": "Used across backend, data science, and AI roles. Rapidly growing in demand."
+    },
+    {
+      "name": "Cloud Services (AWS/GCP)",
+      "demandLevel": "high",
+      "description": "Cloud migration is a major trend among Thai enterprises, driving demand for cloud skills."
+    },
+    {
+      "name": "TypeScript",
+      "demandLevel": "medium",
+      "description": "Increasingly preferred over plain JavaScript in enterprise projects."
+    },
+    {
+      "name": "Docker / Kubernetes",
+      "demandLevel": "medium",
+      "description": "Container orchestration skills are valued in DevOps and senior engineering roles."
+    }
+  ],
+  "salaryRanges": [
+    {
+      "role": "Junior Software Engineer",
+      "min": 25000,
+      "max": 40000,
+      "currency": "THB",
+      "experienceLevel": "0-2 years"
+    },
+    {
+      "role": "Mid-level Software Engineer",
+      "min": 40000,
+      "max": 70000,
+      "currency": "THB",
+      "experienceLevel": "2-5 years"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "min": 70000,
+      "max": 120000,
+      "currency": "THB",
+      "experienceLevel": "5-8 years"
+    },
+    {
+      "role": "Tech Lead / Staff Engineer",
+      "min": 100000,
+      "max": 180000,
+      "currency": "THB",
+      "experienceLevel": "8+ years"
+    }
+  ],
+  "commonJobTitles": [
+    {
+      "title": "Full Stack Developer",
+      "frequency": "very_common",
+      "companies": ["Agoda", "LINE Man Wongnai", "SCB"]
+    },
+    {
+      "title": "Backend Engineer",
+      "frequency": "very_common",
+      "companies": ["True Digital", "KBTG", "Bitkub"]
+    },
+    {
+      "title": "Frontend Developer",
+      "frequency": "common",
+      "companies": ["Ascend Group", "2C2P", "Pomelo"]
+    },
+    {
+      "title": "DevOps Engineer",
+      "frequency": "common",
+      "companies": ["AIS", "dtac", "Grab"]
+    },
+    {
+      "title": "Data Engineer",
+      "frequency": "moderate",
+      "companies": ["Agoda", "SCB", "Central Tech"]
+    }
+  ],
+  "keyInsights": [
+    "Bangkok remains the dominant hub for software engineering roles, accounting for over 85% of all listings.",
+    "Remote and hybrid work options have become standard, with 60% of companies offering flexible arrangements.",
+    "AI/ML skills command a 20-30% salary premium over traditional software engineering roles.",
+    "Thai startups and fintech companies are the most aggressive hirers, often offering equity alongside base salary.",
+    "English proficiency is listed as a requirement in 70% of software engineering positions at multinational companies."
+  ],
+  "sources": [
+    "https://www.jobthai.com",
+    "https://th.jobsdb.com",
+    "https://www.linkedin.com/jobs"
+  ]
+}
